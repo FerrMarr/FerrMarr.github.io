@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uriel Fernando Marín · Redacción técnica, datos y gestión ambiental</title>
+<style>
+:root{
+  /* 1. Primitivos */
+  --green-900:#10291f; --green-700:#1f6b4a; --green-100:#e3f1e8;
+  --sand-50:#faf8f3; --gray-600:#55625c; --white:#fff; --amber-500:#e0a43a;
+  /* 2. Semánticos */
+  --bg:var(--sand-50); --surface:var(--white); --text:var(--green-900); --muted:var(--gray-600);
+  --primary:var(--green-700); --on-primary:var(--white); --soft:var(--green-100); --accent:var(--amber-500);
+  --s1:.5rem; --s2:1rem; --s3:1.5rem; --s4:3rem; --s5:5rem;
+  /* 3. Componentes */
+  --btn-bg:var(--primary); --btn-text:var(--on-primary); --card-bg:var(--surface); --card-radius:16px;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0d1813; --surface:#15241d; --text:#eef5f0; --muted:#a9bbb1;
+  --primary:#63c393; --on-primary:#0d1813; --soft:#1c3328; color-scheme:dark;
+}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.wrap{width:min(1040px,92%);margin:auto}
+header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:var(--s2);padding:var(--s3) 0}
+a{color:inherit}
+nav a{margin-left:var(--s2);text-decoration:none}
+nav a:hover{color:var(--primary)}
+h1,h2{font-family:Georgia,serif;line-height:1.15}
+h1{font-size:clamp(2.2rem,6vw,4rem);max-width:16ch}
+h2{font-size:2rem;margin-bottom:var(--s3)}
+section{padding:var(--s5) 0}
+.tag{display:inline-block;background:var(--soft);padding:.3rem .9rem;border-radius:99px;margin-bottom:var(--s3)}
+.lead{color:var(--muted);font-size:1.2rem;max-width:55ch;margin:var(--s3) 0}
+.btn{display:inline-block;background:var(--btn-bg);color:var(--btn-text);padding:.85rem 1.6rem;border-radius:10px;text-decoration:none;font-weight:600;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--s3)}
+.card{background:var(--card-bg);padding:var(--s3);border-radius:var(--card-radius);border-top:4px solid var(--primary);box-shadow:0 8px 24px rgb(0 0 0/.07)}
+.card h3{margin-bottom:var(--s1)}
+.card p{color:var(--muted)}
+.contact{background:var(--soft);border-radius:var(--card-radius);padding:var(--s4);text-align:center;margin-bottom:var(--s4)}
+.contact p{margin-bottom:var(--s3)}
+footer{text-align:center;color:var(--muted);padding:var(--s3) 0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <strong>Uriel Fernando Marín Rodríguez</strong>
+  <nav aria-label="Principal"><a href="#servicios">Servicios</a><a href="#experiencia">Experiencia</a><a href="#formacion">Formación</a><a href="#contacto">Contacto</a></nav>
+</header>
+<main class="wrap">
+  <section>
+    <span class="tag">Redacción técnica · Datos · Gestión ambiental</span>
+    <h1>Documentos claros, formales y bien sustentados</h1>
+    <p class="lead">Administrador de Empresas e Ingeniero de Software, con más de 10 años de experiencia en gestión administrativa, datos y control documental en los sectores público y privado. Trabajo 100% remoto, en las noches y fines de semana.</p>
+    <a class="btn" href="#contacto">Hablemos de su proyecto</a>
+  </section>
+
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <div class="grid">
+      <article class="card"><h3>Informes técnicos</h3><p>Estructura ordenada, hallazgos precisos y conclusiones fáciles de seguir.</p></article>
+      <article class="card"><h3>Documentos formales</h3><p>Oficios, comunicaciones y respuestas con tono institucional.</p></article>
+      <article class="card"><h3>Revisión y edición</h3><p>Corrección de claridad, coherencia y estilo en textos ya escritos.</p></article>
+      <article class="card"><h3>Datos y asistencia administrativa</h3><p>Digitación, depuración y organización de bases de datos en Excel y Access, y control documental.</p></article>
+    </div>
+  </section>
+
+  <section id="experiencia">
+    <h2>Experiencia</h2>
+    <div class="grid">
+      <article class="card"><h3>Técnico Operativo</h3><p><strong>CVC · Sep 2025 – Actualidad</strong><br>Conceptos e informes, registros en aplicativos y reportes de seguimiento y control ambiental.</p></article>
+      <article class="card"><h3>Auxiliar Administrativo</h3><p><strong>CVC · Oct 2017 – Ago 2025</strong><br>Flujo documental, atención al ciudadano y control de expedientes y bases de datos.</p></article>
+      <article class="card"><h3>Administrador Operativo</h3><p><strong>Jumar Ltda. · Ene 2018 – Ene 2020</strong><br>Procesos administrativos, facturación e indicadores de gestión.</p></article>
+      <article class="card"><h3>Apoyo Profesional en Transporte</h3><p><strong>Sertecviales MGC S.A.S. · Ene 2016 – Sep 2017</strong><br>Control operativo, hojas de cálculo y seguimiento documental.</p></article>
+    </div>
+  </section>
+
+  <section id="formacion">
+    <h2>Formación y herramientas</h2>
+    <div class="grid">
+      <article class="card"><h3>Estudios</h3><p>Maestría en Gerencia de Proyectos, Politécnico Grancolombiano (en curso)<br>Especialista en Gestión Ambiental, Areandina (2019)<br>Posgrado en Gestión del Talento y Dirección de Personas, ISNIB (2019)<br>Administrador de Empresas, INTEP (2021)<br>Ingeniero de Software, EAM (2011)</p></article>
+      <article class="card"><h3>Herramientas</h3><p>Excel (intermedio-avanzado), Access, Word, PowerPoint, Google Workspace, herramientas de IA, gestión documental digital, normatividad ambiental y MIPG.<br>Español nativo · Inglés básico (lectura técnica)</p></article>
+    </div>
+  </section>
+
+  <section id="contacto" class="contact">
+    <h2>Contacto</h2>
+    <p>Cuénteme qué documento necesita y para cuándo.</p>
+    <a class="btn" href="mailto:ingefmarin@gmail.com">Escribirme</a>
+    <p style="margin:var(--s3) 0 0">ingefmarin@gmail.com · <a href="https://wa.me/573145253788">+57 314 525 3788</a><br>Roldanillo, Valle del Cauca, Colombia</p>
+  </section>
+</main>
+<footer>© 2026 Uriel Fernando Marín Rodríguez</footer>
+</body>
+</html>
